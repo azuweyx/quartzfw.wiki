@@ -1,7 +1,7 @@
 # Welcome to the QuartzFW wiki!
 Typescript decorator based nodejs micro framework
 
-### Installation with npm
+### Installation with yarn
 ```sh
 $ yarn add quartzfw
 ```
