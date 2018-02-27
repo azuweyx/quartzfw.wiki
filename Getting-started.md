@@ -10,7 +10,7 @@ $ npm install quartzfw --save-prod
 ```
 
 ## Next step, you have to make a server
-This is our express host. //TODO: LINK TO SERVER DECORATOR
+This is our express host. [@ServerDecorator](https://github.com/azuwey/quartzfw/wiki/Server-Decorator)
 ```typescript
 import { ServerDecorator } from 'quartzfw';
 
