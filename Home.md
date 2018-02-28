@@ -1,5 +1,5 @@
 # Welcome to the QuartzFW wiki!
-Typescript decorator based nodejs micro framework
+QuartzFW is a typescript decorator based nodejs micro framework
 
 ### Installation with yarn
 ```sh
