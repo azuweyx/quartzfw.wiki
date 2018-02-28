@@ -1,4 +1,4 @@
-## First of all you have to install package
+## First of all you have to install the package
 ### Installation with yarn
 ```sh
 $ yarn add quartzfw
