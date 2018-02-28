@@ -1,5 +1,5 @@
 ### Server Decorator
-You can access this params through @ServerDecorator
+You can access these params through @ServerDecorator
 ```typescript
 application: Readonly<Function>,
 /** @default 80 */
