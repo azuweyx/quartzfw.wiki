@@ -1,7 +1,7 @@
 # QuartzFW
 QuartzFW is Typescript decorator based, lightweight nodejs micro framework, with Express and native WebSocket, which you can use to develop REST API / real time backend easily.
 
-### Installation with npm
+### Installation with yarn
 ```sh
 $ yarn add quartzfw
 ```
